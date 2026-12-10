@@ -1,0 +1,20 @@
+{
+  "message": "سڵاو i18n !!",
+  "card": {
+    "cardHolder": "خاوەنی کارت",
+    "fullName": "ناوی تەواو",
+    "expires": "بەسەردەچێت لە",
+    "MM": "مانگ",
+    "YY": "ساڵ"
+  },
+  "cardForm": {
+    "cardNumber": "ژمارەی کارت",
+    "cardName": "ناوی سەر کارت",
+    "expirationDate": "بەرواری بەسەرچوون",
+    "month": "مانگ",
+    "year": "ساڵ",
+    "CVV": "CVV",
+    "submit": "ناردن",
+    "invalidCardNumber": "ژمارەی کارت نادروستە"
+  }
+}

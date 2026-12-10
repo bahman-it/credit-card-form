@@ -1,0 +1,20 @@
+{
+  "message": "مرحباً i18n !!",
+  "card": {
+    "cardHolder": "حامل البطاقة",
+    "fullName": "الاسم الكامل",
+    "expires": "تنتهي في",
+    "MM": "شهر",
+    "YY": "سنة"
+  },
+  "cardForm": {
+    "cardNumber": "رقم البطاقة",
+    "cardName": "اسم حامل البطاقة",
+    "expirationDate": "تاريخ الانتهاء",
+    "month": "الشهر",
+    "year": "السنة",
+    "CVV": "CVV",
+    "submit": "إرسال",
+    "invalidCardNumber": "رقم البطاقة غير صالح"
+  }
+}
